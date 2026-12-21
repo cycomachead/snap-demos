@@ -1,0 +1,126 @@
+{
+  "pyodide": "314.0.8",
+  "python": "3.14.2",
+  "monaco": "0.58.0",
+  "packages": [
+    {
+      "name": "contourpy",
+      "version": "1.3.3",
+      "file": "contourpy-1.3.3-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+      "imports": [
+        "contourpy"
+      ],
+      "bytes": 118874
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "file": "cycler-0.12.1-py3-none-any.whl",
+      "imports": [
+        "cycler"
+      ],
+      "bytes": 8321
+    },
+    {
+      "name": "fonttools",
+      "version": "4.62.1",
+      "file": "fonttools-4.62.1-py3-none-any.whl",
+      "imports": [
+        "fontTools"
+      ],
+      "bytes": 1152647
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.0",
+      "file": "kiwisolver-1.5.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+      "imports": [
+        "kiwisolver"
+      ],
+      "bytes": 36616
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.10.8",
+      "file": "matplotlib-3.10.8-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+      "imports": [
+        "pylab",
+        "mpl_toolkits",
+        "matplotlib"
+      ],
+      "bytes": 6982033
+    },
+    {
+      "name": "numpy",
+      "version": "2.4.6",
+      "file": "numpy-2.4.6-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+      "imports": [
+        "numpy"
+      ],
+      "bytes": 2960568
+    },
+    {
+      "name": "packaging",
+      "version": "26.1",
+      "file": "packaging-26.1-py3-none-any.whl",
+      "imports": [
+        "packaging"
+      ],
+      "bytes": 95852
+    },
+    {
+      "name": "pandas",
+      "version": "3.0.2",
+      "file": "pandas-3.0.2-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+      "imports": [
+        "pandas"
+      ],
+      "bytes": 4177749
+    },
+    {
+      "name": "pillow",
+      "version": "12.2.0",
+      "file": "pillow-12.2.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+      "imports": [
+        "PIL"
+      ],
+      "bytes": 1037806
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.2",
+      "file": "pyparsing-3.3.2-py3-none-any.whl",
+      "imports": [
+        "pyparsing"
+      ],
+      "bytes": 122781
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "file": "python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "imports": [
+        "dateutil"
+      ],
+      "bytes": 229892
+    },
+    {
+      "name": "pytz",
+      "version": "2026.1.post1",
+      "file": "pytz-2026.1.post1-py2.py3-none-any.whl",
+      "imports": [
+        "pytz"
+      ],
+      "bytes": 510489
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "file": "six-1.17.0-py2.py3-none-any.whl",
+      "imports": [
+        "six"
+      ],
+      "bytes": 11050
+    }
+  ]
+}

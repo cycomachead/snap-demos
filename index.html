@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Snap! demos</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body {
+        font: 1.05rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        max-width: 44rem;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 4rem;
+      }
+      h1 { font-size: 1.9rem; margin: 0 0 1.5rem; }
+      h2 { font-size: 1.3rem; margin: 2rem 0 .4rem; }
+      p { margin: .6rem 0; }
+      ul { margin: .6rem 0; padding-left: 1.3rem; }
+      li { margin: .25rem 0; }
+      a { text-underline-offset: .15em; }
+      a:focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
+      .open { font-weight: 600; }
+      footer { margin-top: 3rem; font-size: .9rem; opacity: .8; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Snap<i>!</i> demos</h1>
+
+      <h2>Snap<i>!</i> and Python, side by side</h2>
+      <p class="open"><a href="snap-python/python.html">Open the demo</a></p>
+      <p>
+        The page opens Snap<i>!</i> with a Python pane next to the blocks:
+        build a script or type Python and the other side follows, then press
+        <b>Run</b> (or the green flag) — Python runs in the browser, and
+        <b>File ▸ Example: Weather / Penguins / Planets</b> opens a project
+        to start from. In <a href="snap-python/snap.html">plain
+        Snap<i>!</i></a> the pane is switched on by importing the library
+        <i>Python (side by side)</i> (file menu ▸ <i>Libraries…</i>); use a
+        current Chrome or Edge.
+      </p>
+      <ul>
+        <li><a href="snap-python/python.html?view=code">Python only</a>:
+          the editor, the console and the stage</li>
+        <li>The examples:
+          <a href="snap-python/python.html?example=weather">Weather</a>
+          (the <i>url</i> block),
+          <a href="snap-python/python.html?example=penguins">Penguins</a>
+          (a table from the web),
+          <a href="snap-python/python.html?example=planets">Planets</a>
+          (pandas, NumPy, Matplotlib)</li>
+      </ul>
+    </main>
+    <footer>
+      <p>
+        A prototype, built on the accessible fork of Snap<i>!</i>
+        (<a href="https://github.com/cycomachead/snap-a11y">source</a>,
+        AGPL&nbsp;3). The first run fetches Python itself from this site,
+        about 13&nbsp;MB; the Planets example fetches another 17&nbsp;MB of
+        libraries.
+      </p>
+    </footer>
+  </body>
+</html>
