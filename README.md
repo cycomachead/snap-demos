@@ -63,6 +63,26 @@ on purpose in this copy: `python.html` and `python/config.js` point at
 addresses are relative. Python packages outside the standard library
 (NumPy and the like) are not included.
 
+## snap-python-9-3 — Snap! ⇄ Python, implementation 9-3 (Claude Opus 5.5)
+
+Another prototype of the same idea, from branch
+`cycomachead/9-build-snap-python-prototype/3` of
+[cycomachead/snap-a11y](https://github.com/cycomachead/snap-a11y)
+(design notes in `docs/python/` there).
+
+* `snap-python-9-3/python.html` — blocks and Python side by side; *View*
+  (Alt+1/2/3) switches to Python only or blocks only
+* `snap-python-9-3/snap.html` — Snap<em>!</em>; *File ▸ Python mode…*
+  carries the current project over
+
+The folder is the repository's static files plus `python/vendor/`
+(Pyodide 314.0.8 and Monaco 0.52.2, made by `sh python/tools/vendor.sh`),
+so nothing is loaded from a CDN. `python-coi-sw.js` is a small service
+worker that gives `python.html` the cross-origin isolation GitHub Pages
+can't send as headers (needed for `input()` and Stop); the page reloads
+once on the first visit. Snap<em>!</em>'s usage counter is removed from
+`snap.html`, as in `snap-python/`.
+
 ## Licences
 
 Snap<em>!</em> and the extension: AGPL 3 or later (`snap-python/LICENSE`).
