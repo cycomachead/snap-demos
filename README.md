@@ -41,6 +41,28 @@ be counted as Snap<em>!</em>), and `index.html` of the folder leads to
 `.nojekyll` at the top tells GitHub Pages to serve the files as they are
 (two of the extension's Python files begin with an underscore).
 
+## snap-python-9-2 — Snap! + Python, implementation 9/2
+
+Another implementation of the same ticket, kept next to the first one
+(agent: Claude Code, Claude Fable 5.2).
+
+* `snap-python-9-2/python.html` — blocks and Python side by side; the view
+  is on when the page opens. `?view=python` and `?view=blocks` select the
+  other two views, as do the *View* buttons.
+* `snap-python-9-2/snap.html` — plain Snap<em>!</em> of the fork.
+* `snap-python-9-2/docs/python/` — its documentation and plans.
+
+The folder is `git archive` of
+[cycomachead/snap-a11y](https://github.com/cycomachead/snap-a11y), branch
+`cycomachead/9-build-snap-python-prototype/2` (commit `0403e813`), without
+`tests/` and the manual's `.docx`, plus `python/vendor/`: Pyodide 314.0.8
+and the Monaco editor 0.58.0 as their npm packages publish them. Changed
+on purpose in this copy: `python.html` and `python/config.js` point at
+`python/vendor/` instead of a CDN, the usage counter is removed from
+`snap.html`, and the folder's `index.html` leads to `python.html`. All
+addresses are relative. Python packages outside the standard library
+(NumPy and the like) are not included.
+
 ## Licences
 
 Snap<em>!</em> and the extension: AGPL 3 or later (`snap-python/LICENSE`).
